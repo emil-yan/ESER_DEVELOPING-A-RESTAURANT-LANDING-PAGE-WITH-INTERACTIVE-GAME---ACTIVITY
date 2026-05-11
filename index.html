@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chibugbog — Boodle Fight, Filipino Style</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=Barlow+Condensed:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#1a0e05] text-[#f5e6c8] overflow-x-hidden">
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="logo-text text-3xl text-[#e8a020] tracking-widest">CHIBUGBOG</a>
+      <div class="hidden md:flex gap-8 items-center font-['Barlow_Condensed'] tracking-widest text-sm uppercase">
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Kainan</a>
+        <a href="#boodle" class="nav-link">Boodle Fight</a>
+        <a href="#game" class="nav-link text-[#e8a020] border border-[#e8a020] px-4 py-1 hover:bg-[#e8a020] hover:text-[#1a0e05] transition-all">Play</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-[#e8a020] text-2xl">☰</button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#1a0e05]/95 px-6 pb-4 flex flex-col gap-4 font-['Barlow_Condensed'] tracking-widest text-sm uppercase">
+      <a href="#story" class="nav-link py-2 border-b border-[#3a2010]">Our Story</a>
+      <a href="#menu" class="nav-link py-2 border-b border-[#3a2010]">Kainan</a>
+      <a href="#boodle" class="nav-link py-2 border-b border-[#3a2010]">Boodle Fight</a>
+      <a href="#game" class="nav-link py-2 text-[#e8a020]">Play the Game</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="hero-bg absolute inset-0"></div>
+    <div class="banana-leaf-overlay absolute inset-0 opacity-10"></div>
+
+    <!-- Floating decorative elements -->
+    <div class="absolute top-1/4 left-8 text-6xl animate-float opacity-30">🌿</div>
+    <div class="absolute top-1/3 right-12 text-5xl animate-float-delayed opacity-25">🍌</div>
+    <div class="absolute bottom-1/4 left-1/4 text-4xl animate-float opacity-20">🌶️</div>
+
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <p class="font-['Barlow_Condensed'] tracking-[0.5em] text-[#e8a020] text-sm md:text-base uppercase mb-4 animate-fade-in">Authentic Filipino Boodle Fight</p>
+      <h1 class="logo-text text-[clamp(4rem,15vw,12rem)] leading-none text-[#f5e6c8] mb-2 animate-slide-up">
+        CHIBUGBOG
+      </h1>
+      <p class="font-['Lora'] italic text-[#c4956a] text-lg md:text-2xl mb-8 animate-slide-up-delay">
+        Kain tayo. Sabay. — <em>Eat together. Right now.</em>
+      </p>
+      <p class="font-['Lora'] text-[#a07850] max-w-xl mx-auto text-base mb-10 animate-fade-in-delay">
+        One banana leaf. Endless rice. A feast that brings the bayanihan spirit straight to your table — no plates, no pretense, just pure Filipino fiesta.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-delay">
+        <a href="#menu" class="cta-btn-primary font-['Barlow_Condensed'] tracking-widest uppercase px-8 py-4 text-lg">
+          See the Kainan
+        </a>
+        <a href="#boodle" class="cta-btn-secondary font-['Barlow_Condensed'] tracking-widest uppercase px-8 py-4 text-lg">
+          Order Boodle Fight
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <div class="w-px h-12 bg-gradient-to-b from-[#e8a020] to-transparent mx-auto mb-1"></div>
+      <p class="font-['Barlow_Condensed'] tracking-widest text-xs text-[#a07850] uppercase">Scroll</p>
+    </div>
+  </section>
+
+  <!-- STAND OUT STRIP -->
+  <div class="bg-[#e8a020] py-3 overflow-hidden">
+    <div class="marquee-track font-['Barlow_Condensed'] tracking-widest text-[#1a0e05] font-black uppercase text-sm">
+      <span class="marquee-content">
+        🍚 All-You-Can-Rice &nbsp;•&nbsp; 🍌 Banana Leaf Served &nbsp;•&nbsp; 🦐 Fresh Seafood Daily &nbsp;•&nbsp; 🌶️ Fiesta Flavors &nbsp;•&nbsp; 🍖 Slow-Grilled Lechon &nbsp;•&nbsp; 🤝 Bayanihan at Every Table &nbsp;•&nbsp;
+        🍚 All-You-Can-Rice &nbsp;•&nbsp; 🍌 Banana Leaf Served &nbsp;•&nbsp; 🦐 Fresh Seafood Daily &nbsp;•&nbsp; 🌶️ Fiesta Flavors &nbsp;•&nbsp; 🍖 Slow-Grilled Lechon &nbsp;•&nbsp; 🤝 Bayanihan at Every Table &nbsp;•&nbsp;
+      </span>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+  <section id="story" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Left: Text -->
+        <div>
+          <p class="font-['Barlow_Condensed'] tracking-[0.4em] text-[#e8a020] text-sm uppercase mb-4">The Story Behind the Name</p>
+          <h2 class="logo-text text-5xl md:text-7xl text-[#f5e6c8] mb-6 leading-tight">
+            CHIBOG<br/><span class="text-[#e8a020]">+</span><br/>BUGBOG
+          </h2>
+          <div class="w-16 h-px bg-[#e8a020] mb-8"></div>
+          <p class="font-['Lora'] text-[#c4956a] text-lg mb-6 leading-relaxed">
+            <em>Chibog</em> — the street word for eating. <em>Bugbog</em> — the primal Filipino spirit of going all-out, competing, pushing past your limits. Together, they mean one thing: <strong class="text-[#f5e6c8]">eat like you mean it.</strong>
+          </p>
+          <p class="font-['Lora'] text-[#a07850] mb-6 leading-relaxed">
+            Born from the tradition of the Boodle Fight — where soldiers, farmers, and families alike gathered around a long banana-leaf table piled high with food — Chibugbog is the fast-food answer to an ancient Filipino ritual.
+          </p>
+          <p class="font-['Lora'] text-[#a07850] leading-relaxed">
+            We believe the best meals are not eaten alone. Every package we serve is designed to be shared, fought over, and remembered.
+          </p>
+        </div>
+        <!-- Right: Stats / Highlights -->
+        <div class="grid grid-cols-2 gap-6">
+          <div class="stat-card p-6 rounded">
+            <p class="logo-text text-5xl text-[#e8a020] mb-2">2019</p>
+            <p class="font-['Barlow_Condensed'] tracking-widest text-sm uppercase text-[#a07850]">Founded in Cavite</p>
+          </div>
+          <div class="stat-card p-6 rounded">
+            <p class="logo-text text-5xl text-[#e8a020] mb-2">10+</p>
+            <p class="font-['Barlow_Condensed'] tracking-widest text-sm uppercase text-[#a07850]">Signature Dishes</p>
+          </div>
+          <div class="stat-card p-6 rounded">
+            <p class="logo-text text-5xl text-[#e8a020] mb-2">100%</p>
+            <p class="font-['Barlow_Condensed'] tracking-widest text-sm uppercase text-[#a07850]">Filipino Recipes</p>
+          </div>
+          <div class="stat-card p-6 rounded">
+            <p class="logo-text text-5xl text-[#e8a020] mb-2">∞</p>
+            <p class="font-['Barlow_Condensed'] tracking-widest text-sm uppercase text-[#a07850]">Steamed Rice</p>
+          </div>
+          <!-- Best seller badge -->
+          <div class="col-span-2 best-seller-card p-6 rounded flex items-center gap-4">
+            <div class="text-4xl"></div>
+            <div>
+              <p class="font-['Barlow_Condensed'] tracking-widest text-xs uppercase text-[#e8a020] mb-1">Best Seller</p>
+              <p class="logo-text text-2xl text-[#f5e6c8]">LECHON PAKSIW RICE BOWL</p>
+              <p class="font-['Lora'] text-[#a07850] text-sm mt-1">The one dish that started it all — crispy lechon belly bathed in vinegar-soy glaze, served over garlic sinangag.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="py-24 px-6 bg-[#120a03]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <p class="font-['Barlow_Condensed'] tracking-[0.4em] text-[#e8a020] text-sm uppercase mb-4">What We Serve</p>
+        <h2 class="logo-text text-5xl md:text-8xl text-[#f5e6c8] mb-4">ANG KAINAN</h2>
+        <p class="font-['Lora'] italic text-[#a07850] text-lg">The feast laid out before you</p>
+        <div class="w-24 h-px bg-[#e8a020] mx-auto mt-6"></div>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="flex gap-3 justify-center flex-wrap mb-12">
+        <button class="menu-tab active font-['Barlow_Condensed'] tracking-widest uppercase text-sm px-6 py-2" data-cat="all">Lahat</button>
+        <button class="menu-tab font-['Barlow_Condensed'] tracking-widest uppercase text-sm px-6 py-2" data-cat="rice">Rice Meals</button>
+        <button class="menu-tab font-['Barlow_Condensed'] tracking-widest uppercase text-sm px-6 py-2" data-cat="ulam">Ulam</button>
+        <button class="menu-tab font-['Barlow_Condensed'] tracking-widest uppercase text-sm px-6 py-2" data-cat="silog">Silog</button>
+        <button class="menu-tab font-['Barlow_Condensed'] tracking-widest uppercase text-sm px-6 py-2" data-cat="drinks">Inumin</button>
+      </div>
+
+      <!-- Menu grid -->
+      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Item 1 -->
+        <div class="menu-card" data-cat="rice">
+          <div class="menu-emoji">🍖</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <span class="bestseller-tag font-['Barlow_Condensed'] text-xs uppercase tracking-widest">Best Seller</span>
+                <h3 class="logo-text text-2xl text-[#f5e6c8] mt-1">Lechon Paksiw<br/>Rice Bowl</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱99</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Leftover lechon never tasted this alive — slow-braised in vinegar, soy, and brown sugar until the skin crisps back to glory. Served over sinangag that soaks up every last drop of that mahogany glaze.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-card" data-cat="ulam">
+          <div class="menu-emoji">🦐</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Sugpo sa<br/>Gata</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱149</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Fat tiger prawns simmered in thick coconut milk with lemongrass, chili, and pandan — a coastal Filipino grandmother's secret turned into your lunchtime obsession. The kind of dish you eat with your bare hands.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-card" data-cat="ulam">
+          <div class="menu-emoji">🐟</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Inihaw na<br/>Bangus</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱129</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Whole milkfish butterflied and stuffed with tomatoes, onion, and ginger — then charcoal-grilled until the belly turns golden and the skin blisters just right. Pair it with our sinamak vinegar dip and infinite rice.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="menu-card" data-cat="silog">
+          <div class="menu-emoji">🍳</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <span class="bestseller-tag font-['Barlow_Condensed'] text-xs uppercase tracking-widest">Fan Fave</span>
+                <h3 class="logo-text text-2xl text-[#f5e6c8] mt-1">Tapsilog<br/>Royale</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱119</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Our version of the silog trinity: marinated beef tapa with a hint of calamansi bite, garlic fried rice that smells like Sunday morning, and a sunny-side egg with yolk the color of sunrise. A meal that refuses to be ordinary.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="menu-card" data-cat="ulam">
+          <div class="menu-emoji">🥘</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Kare-Kare<br/>Pata</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱169</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Fall-off-the-bone pork knuckle slow-cooked in a thick peanut-annatto broth with banana blossom and eggplant. This is fiesta food in its most primal form — rich, earthy, and absolutely non-negotiable with bagoong.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="menu-card" data-cat="rice">
+          <div class="menu-emoji">🍗</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Adobo Flakes<br/>Garlic Rice</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱89</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Twice-cooked chicken adobo — first braised until meltingly tender, then shredded and pan-fried until crispy and caramelized — tossed over mountains of garlic rice. Simple. Perfect. Irreplaceable.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="menu-card" data-cat="ulam">
+          <div class="menu-emoji">🥩</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Crispy<br/>Bagnet</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱159</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Ilocos-style double-fried pork belly — boiled, dried, then deep-fried twice until every inch crackles like thunder. The skin blisters into a thousand tiny bubbles of pure crunch. Eat it fast before the guilt catches up.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="menu-card" data-cat="silog">
+          <div class="menu-emoji">🐷</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Longsilog<br/>Hamonado</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱109</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Sweet-style Pampanga longganisa links — plump, garlicky, with a hamonado sweetness that caramelizes in the pan — with sinangag and a soft fried egg. The breakfast that makes you forget what time it is.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-emoji">🥤</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <h3 class="logo-text text-2xl text-[#f5e6c8]">Salabat<br/>Lemonade</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱59</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Fresh ginger brewed with calamansi juice, raw honey, and a pinch of peppercorn — served cold over crushed ice. Warm and spicy and citrusy all at once. The drink your lola would be proud of and your stomach will thank you for.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-emoji">🍹</div>
+          <div class="menu-card-inner p-6">
+            <div class="flex justify-between items-start mb-2">
+              <div>
+                <span class="bestseller-tag font-['Barlow_Condensed'] text-xs uppercase tracking-widest">House Special</span>
+                <h3 class="logo-text text-2xl text-[#f5e6c8] mt-1">Buko Pandan<br/>Shake</h3>
+              </div>
+              <span class="menu-price font-['Bebas_Neue'] text-3xl text-[#e8a020]">₱79</span>
+            </div>
+            <p class="font-['Lora'] text-[#a07850] text-sm leading-relaxed mt-3">
+              Young coconut strips, pandan-scented cream, and crushed green jelly all blended into a thick, tropical milkshake that tastes exactly like the dessert section of every Filipino town fiesta you've ever loved.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOODLE FIGHT CTA -->
+  <section id="boodle" class="py-24 px-6 boodle-section relative overflow-hidden">
+    <div class="absolute inset-0 boodle-bg opacity-20"></div>
+    <div class="relative z-10 max-w-4xl mx-auto text-center">
+      <p class="font-['Barlow_Condensed'] tracking-[0.4em] text-[#e8a020] text-sm uppercase mb-4">The Main Event</p>
+      <h2 class="logo-text text-5xl md:text-8xl text-[#f5e6c8] mb-6 leading-tight">BOODLE<br/>FIGHT<br/>PACKAGE</h2>
+      <p class="font-['Lora'] text-[#c4956a] text-xl mb-4 italic">One banana leaf. All the ulam. No utensils. Pure chaos.</p>
+      <p class="font-['Lora'] text-[#a07850] max-w-2xl mx-auto mb-10 leading-relaxed">
+        This is what we were born to serve. A full spread of lechon, inihaw, kare-kare, seafood, and bottomless rice — all laid out on a fresh banana leaf for 4–10 people to tear into with bare hands. Bayanihan in every bite.
+      </p>
+      <div class="grid grid-cols-3 gap-4 max-w-lg mx-auto mb-10">
+        <div class="boodle-tier">
+          <p class="logo-text text-3xl text-[#e8a020]">4 pax</p>
+          <p class="font-['Barlow_Condensed'] tracking-widest text-xs uppercase text-[#a07850]">Maliit</p>
+          <p class="font-['Bebas_Neue'] text-2xl text-[#f5e6c8] mt-2">₱699</p>
+        </div>
+        <div class="boodle-tier border-[#e8a020]">
+          <p class="logo-text text-3xl text-[#e8a020]">6 pax</p>
+          <p class="font-['Barlow_Condensed'] tracking-widest text-xs uppercase text-[#a07850]">Katamtaman</p>
+          <p class="font-['Bebas_Neue'] text-2xl text-[#f5e6c8] mt-2">₱999</p>
+        </div>
+        <div class="boodle-tier">
+          <p class="logo-text text-3xl text-[#e8a020]">10 pax</p>
+          <p class="font-['Barlow_Condensed'] tracking-widest text-xs uppercase text-[#a07850]">Malaki</p>
+          <p class="font-['Bebas_Neue'] text-2xl text-[#f5e6c8] mt-2">₱1,599</p>
+        </div>
+      </div>
+      <a href="#game" class="cta-btn-primary font-['Barlow_Condensed'] tracking-widest uppercase px-10 py-4 text-xl inline-block">
+        Think You Can Eat? Prove It →
+      </a>
+    </div>
+  </section>
+
+  <!-- GAME SECTION -->
+  <section id="game" class="py-24 px-6 bg-[#0d0702]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="font-['Barlow_Condensed'] tracking-[0.4em] text-[#e8a020] text-sm uppercase mb-4">Interactive Game</p>
+        <h2 class="logo-text text-5xl md:text-7xl text-[#f5e6c8] mb-4">BUGBOG<br/>KAINAN</h2>
+        <p class="font-['Lora'] italic text-[#c4956a] text-lg mb-4">Out-click the bot. Out-eat the competition.</p>
+        <p class="font-['Lora'] text-[#a07850] max-w-xl mx-auto text-sm">
+          Channel your inner boodle fight energy. Click the food faster than the AI opponent before the 30-second timer ends. First to fill their plate wins bragging rights — and bragging rights are everything.
+        </p>
+      </div>
+      <!-- Game canvas container -->
+      <div id="game-wrapper" class="game-wrapper rounded-lg overflow-hidden">
+        <canvas id="gameCanvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0d0702] border-t border-[#2a1505] py-12 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <p class="logo-text text-4xl text-[#e8a020] mb-3">CHIBUGBOG</p>
+        <p class="font-['Lora'] italic text-[#a07850] text-sm mb-4">Kain tayo. Sabay.</p>
+        <p class="font-['Lora'] text-[#7a5530] text-xs leading-relaxed">Filipino Boodle Fight Fast Food.<br/>Est. 2019, Cavite.</p>
+      </div>
+      <div>
+        <p class="font-['Barlow_Condensed'] tracking-widest uppercase text-[#c4956a] text-sm mb-4">Hanapin Kami</p>
+        <p class="font-['Lora'] text-[#7a5530] text-sm leading-relaxed">📍 Bayan ng Cavite, Cavite<br/>📞 0912-CHIBUGBOG<br/>📧 kumain@chibugbog.ph</p>
+      </div>
+      <div>
+        <p class="font-['Barlow_Condensed'] tracking-widest uppercase text-[#c4956a] text-sm mb-4">Oras ng Kainan</p>
+        <p class="font-['Lora'] text-[#7a5530] text-sm leading-relaxed">Lunes – Biyernes: 10AM – 9PM<br/>Sabado – Linggo: 8AM – 10PM<br/><span class="text-[#e8a020]">Dito sa Chibugbog, Walang araw na walang pagkain at bugbog sa sarap!</span></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-[#1a0a02] flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="font-['Barlow_Condensed'] tracking-widest text-[#4a2a0a] text-xs uppercase">© 2025 Chibugbog. All Rights Reserved.</p>
+      <p class="font-['Barlow_Condensed'] tracking-widest text-[#4a2a0a] text-xs uppercase">Gawang Bayanihan!</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

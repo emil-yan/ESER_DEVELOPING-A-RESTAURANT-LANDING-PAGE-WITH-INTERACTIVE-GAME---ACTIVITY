@@ -1,0 +1,267 @@
+/* =============================================
+   CHIBUGBOG — Custom Stylesheet
+   Stack: Tailwind CDN + Custom CSS
+   ============================================= */
+
+/* ── Root Variables ─────────────────────────── */
+:root {
+  --gold: #e8a020;
+  --cream: #f5e6c8;
+  --brown-light: #c4956a;
+  --brown-mid: #a07850;
+  --brown-dark: #7a5530;
+  --bg-deep: #1a0e05;
+  --bg-darker: #120a03;
+  --bg-darkest: #0d0702;
+  --surface: #2a1505;
+  --surface-hover: #3a2010;
+}
+
+/* ── Typography ─────────────────────────────── */
+.logo-text {
+  font-family: 'Bebas Neue', 'Barlow Condensed', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* ── Hero Background ────────────────────────── */
+.hero-bg {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(232, 160, 32, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(196, 149, 106, 0.08) 0%, transparent 50%),
+    linear-gradient(180deg, #0d0702 0%, #1a0e05 40%, #2a1505 70%, #1a0e05 100%);
+}
+
+.banana-leaf-overlay {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 60px,
+    rgba(34, 85, 20, 0.04) 60px,
+    rgba(34, 85, 20, 0.04) 61px
+  );
+}
+
+/* ── Navbar ─────────────────────────────────── */
+#navbar {
+  background: transparent;
+}
+#navbar.scrolled {
+  background: rgba(13, 7, 2, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(232, 160, 32, 0.15);
+}
+
+.nav-link {
+  font-family: 'Barlow Condensed', sans-serif;
+  color: var(--brown-light);
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+.nav-link:hover {
+  color: var(--gold);
+}
+
+/* ── Marquee ────────────────────────────────── */
+.marquee-track {
+  white-space: nowrap;
+  overflow: hidden;
+}
+.marquee-content {
+  display: inline-block;
+  animation: marquee 24s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ── Animations ─────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50%       { transform: translateY(-18px) rotate(3deg); }
+}
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0px) rotate(5deg); }
+  50%       { transform: translateY(-12px) rotate(-5deg); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-float-delayed { animation: float-delayed 8s ease-in-out infinite; }
+.animate-fade-in { animation: fade-in 1s ease forwards; }
+.animate-slide-up { animation: slide-up 0.9s ease forwards; }
+.animate-slide-up-delay { animation: slide-up 0.9s 0.2s ease both; }
+.animate-fade-in-delay { animation: fade-in 1s 0.4s ease both; }
+
+/* ── CTA Buttons ────────────────────────────── */
+.cta-btn-primary {
+  background: var(--gold);
+  color: var(--bg-deepest, #0d0702);
+  display: inline-block;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  font-weight: 700;
+}
+.cta-btn-primary:hover {
+  background: var(--cream);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(232, 160, 32, 0.35);
+}
+.cta-btn-secondary {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  display: inline-block;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+.cta-btn-secondary:hover {
+  background: var(--gold);
+  color: var(--bg-darkest, #0d0702);
+  transform: translateY(-2px);
+}
+
+/* ── Story stat cards ───────────────────────── */
+.stat-card {
+  background: rgba(42, 21, 5, 0.7);
+  border: 1px solid rgba(232, 160, 32, 0.2);
+  transition: border-color 0.2s;
+}
+.stat-card:hover { border-color: var(--gold); }
+
+.best-seller-card {
+  background: rgba(232, 160, 32, 0.08);
+  border: 1px solid rgba(232, 160, 32, 0.35);
+}
+
+/* ── Menu Tabs ──────────────────────────────── */
+.menu-tab {
+  background: transparent;
+  border: 1px solid var(--surface-hover);
+  color: var(--brown-mid);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.menu-tab:hover,
+.menu-tab.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg-darkest, #0d0702);
+}
+
+/* ── Menu Cards ─────────────────────────────── */
+.menu-card {
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+.menu-card:hover {
+  transform: translateY(-4px);
+}
+.menu-card-inner {
+  background: rgba(26, 14, 5, 0.85);
+  border: 1px solid rgba(232, 160, 32, 0.12);
+  transition: border-color 0.3s;
+  position: relative;
+  z-index: 1;
+}
+.menu-card:hover .menu-card-inner {
+  border-color: rgba(232, 160, 32, 0.45);
+  background: rgba(42, 21, 5, 0.95);
+}
+.menu-emoji {
+  position: absolute;
+  top: -8px;
+  right: 16px;
+  font-size: 3.5rem;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.menu-card:hover .menu-emoji {
+  opacity: 0.35;
+  transform: scale(1.1) rotate(5deg);
+}
+
+.bestseller-tag {
+  background: var(--gold);
+  color: var(--bg-darkest, #0d0702);
+  padding: 2px 8px;
+  font-size: 0.65rem;
+  display: inline-block;
+}
+.menu-price {
+  white-space: nowrap;
+}
+
+/* ── Hidden menu items (filtering) ─────────── */
+.menu-card.hidden {
+  display: none;
+}
+
+/* ── Boodle Fight section ───────────────────── */
+.boodle-section {
+  background: linear-gradient(135deg, #1a0e05 0%, #2d1408 50%, #1a0e05 100%);
+}
+.boodle-bg {
+  background-image:
+    radial-gradient(circle at 30% 50%, rgba(232, 160, 32, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 70% 50%, rgba(196, 100, 20, 0.1) 0%, transparent 50%);
+}
+.boodle-tier {
+  border: 1px solid rgba(232, 160, 32, 0.2);
+  padding: 16px 12px;
+  text-align: center;
+  transition: border-color 0.2s, background 0.2s;
+}
+.boodle-tier:hover {
+  border-color: var(--gold);
+  background: rgba(232, 160, 32, 0.07);
+}
+
+/* ── Game Wrapper ───────────────────────────── */
+.game-wrapper {
+  background: #0d0702;
+  border: 2px solid rgba(232, 160, 32, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+#gameCanvas {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+}
+
+/* ── Scroll reveal helper ───────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Scrollbar ──────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-darkest, #0d0702); }
+::-webkit-scrollbar-thumb { background: var(--surface-hover); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* ── Responsive adjustments ─────────────────── */
+@media (max-width: 640px) {
+  .game-wrapper { border-radius: 8px; }
+}
